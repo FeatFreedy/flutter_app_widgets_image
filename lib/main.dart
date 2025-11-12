@@ -17,7 +17,33 @@ class MainApp extends StatelessWidget {
           centerTitle: true,
           backgroundColor: Colors.blueAccent,
         ),
-        body: Center(child:Text('Bienvenue dans cet atelier!')),
+        body: Container (
+          alignment: Alignment.topCenter,
+          child: Column (
+            children: [
+              SizedBox(height: 20),
+              Text(
+                "Bienvenue dans l'atelier de Freedy !",
+                style: TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                  color: const Color.fromARGB(255, 250, 250, 5),
+                ),
+              ),
+              SizedBox(height:20),
+              Image.network(
+                "https://picsum.photos/200",
+                width: 200,
+              ),
+              SizedBox(height:20),
+              Text (
+                "Cet atelier est realisé par Freedy.",
+                textAlign: TextAlign.center,
+                style: TextStyle (fontSize: 16),
+              )
+            ],
+            )
+          )
         )
       );
   }
