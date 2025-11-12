@@ -27,7 +27,7 @@ class MainApp extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 24,
                   fontWeight: FontWeight.bold,
-                  color: const Color.fromARGB(255, 250, 250, 5),
+                  color: const Color.fromARGB(255, 250, 5, 197),
                 ),
               ),
               SizedBox(height:20),
@@ -40,11 +40,28 @@ class MainApp extends StatelessWidget {
                 "Cet atelier est realisé par Freedy.",
                 textAlign: TextAlign.center,
                 style: TextStyle (fontSize: 16),
-              )
+              ),
+              SizedBox(height: 30), 
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: [
+                  ElevatedButton(onPressed: () {
+                    print("Tu as cliqué sur Commencer.");
+                    },
+                    child: Text('Commencer')
+                  ),
+                  OutlinedButton(
+                    onPressed: () {
+                      print("Tu as cliqué sur En savoir plus.");
+                    },
+                    child: Text('En savoir plus'), 
+                  ),
+                ],
+              ),
             ],
-            )
           )
         )
-      );
+      )
+    );
   }
 }
